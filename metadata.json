@@ -1,0 +1,6 @@
+{
+  "name": "Silicon Bench",
+  "description": "Интерактивное сравнение производительности видеокарт и процессоров в играх и синтетических тестах с параметрами тестовых стендов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
